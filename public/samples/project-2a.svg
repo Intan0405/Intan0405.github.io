@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F9F4EF"/>
+  <rect x="36" y="32" width="728" height="436" rx="18" fill="#FFFFFF" stroke="#E6DAD2" stroke-width="1.5"/>
+  <!-- Left list -->
+  <rect x="56" y="54" width="236" height="392" rx="12" fill="#FAF6F2" stroke="#EADFD7"/>
+  <rect x="74" y="74" width="200" height="34" rx="8" fill="#FFFFFF" stroke="#E5D8D0"/>
+  <text x="90" y="95" font-family="system-ui, sans-serif" font-size="11" fill="#8C7D82">Cari UMKM di Padang...</text>
+  <rect x="74" y="124" width="200" height="74" rx="10" fill="#FFFFFF" stroke="#E8C5CE"/>
+  <rect x="88" y="138" width="120" height="12" rx="6" fill="#1E191B" opacity="0.8"/>
+  <rect x="88" y="158" width="160" height="10" rx="5" fill="#DFD3CC"/>
+  <rect x="88" y="175" width="76" height="14" rx="7" fill="#FBECEF"/>
+  <rect x="74" y="210" width="200" height="74" rx="10" fill="#FFFFFF" stroke="#EADFD7"/>
+  <rect x="88" y="224" width="140" height="12" rx="6" fill="#1E191B" opacity="0.7"/>
+  <rect x="88" y="244" width="150" height="10" rx="5" fill="#DFD3CC"/>
+  <rect x="74" y="296" width="200" height="74" rx="10" fill="#FFFFFF" stroke="#EADFD7"/>
+  <rect x="88" y="310" width="110" height="12" rx="6" fill="#1E191B" opacity="0.7"/>
+  <rect x="88" y="330" width="164" height="10" rx="5" fill="#DFD3CC"/>
+  <!-- Map area -->
+  <rect x="312" y="54" width="432" height="392" rx="12" fill="#F5EFE9" stroke="#EADFD7"/>
+  <path d="M312 140 Q450 180 540 120 T744 170" stroke="#FFFFFF" stroke-width="10" fill="none"/>
+  <path d="M380 54 Q430 220 400 446" stroke="#FFFFFF" stroke-width="12" fill="none"/>
+  <path d="M312 310 Q520 290 744 340" stroke="#EEDFD6" stroke-width="6" fill="none"/>
+  <path d="M560 54 L590 446" stroke="#FFFFFF" stroke-width="8" fill="none"/>
+  <!-- Pins -->
+  <circle cx="480" cy="210" r="18" fill="#C45371" opacity="0.18"/>
+  <circle cx="480" cy="210" r="9" fill="#C45371" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="605" cy="285" r="8" fill="#D86D88" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="408" cy="316" r="8" fill="#D86D88" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- Popup -->
+  <rect x="504" y="156" width="176" height="66" rx="10" fill="#FFFFFF" stroke="#E8C5CE"/>
+  <text x="520" y="180" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1E191B">Sentra Kuliner Padang</text>
+  <text x="520" y="200" font-family="system-ui, sans-serif" font-size="10" fill="#8C7D82">Kec. Padang Barat • 1.2 km</text>
+</svg>

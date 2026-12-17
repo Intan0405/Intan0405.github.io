@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5ECE6"/>
+  <rect x="24" y="24" width="352" height="352" rx="28" fill="#FDFCFB" stroke="#E8D8D2" stroke-width="2"/>
+  <circle cx="200" cy="158" r="56" fill="#F3D5DE" stroke="#C45371" stroke-width="2"/>
+  <path d="M112 316C112 267.399 151.399 228 200 228C248.601 228 288 267.399 288 316" fill="#F8E7EC" stroke="#C45371" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="152" r="24" fill="#C45371" opacity="0.22"/>
+  <text x="200" y="352" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#7D6B70" letter-spacing="1.5">FOTO PROFIL</text>
+</svg>

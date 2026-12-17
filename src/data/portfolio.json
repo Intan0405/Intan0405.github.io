@@ -1,0 +1,113 @@
+{
+  "profile": {
+    "name": "Intan Apriliani Putri",
+    "role": "Informatics & Full-Stack Web Developer",
+    "availabilityText": "Siap untuk Magang",
+    "isAvailable": true,
+    "headline": "Membangun aplikasi web yang rapi, cepat, dan mudah digunakan dari Padang untuk tim produk modern.",
+    "bio": "Mahasiswa tingkat akhir D3 Manajemen Informatika yang berfokus pada pengembangan antarmuka web modern, REST API, serta sistem informasi berbasis data. Terbiasa mengerjakan proyek end-to-end mulai dari perancangan skema database hingga deployment.",
+    "photo": "/samples/avatar-sample.svg",
+    "education": "D3 Manajemen Informatika — Politeknik Negeri Padang",
+    "educationPeriod": "2024 – Sekarang",
+    "email": "intanapril1105@gmail.com",
+    "phone": "+62 856-6839-7783",
+    "address": "Komplek Cendana, Mata Air, Padang Selatan, Kota Padang, Sumatera Barat",
+    "linkedin": "https://www.linkedin.com/in/intan-apriliani-putri",
+    "programmingLanguages": [
+      "TypeScript",
+      "JavaScript",
+      "Python",
+      "PHP",
+      "SQL",
+      "HTML / CSS"
+    ],
+    "frameworks": [
+      "React",
+      "Next.js",
+      "Laravel",
+      "Node.js / Express",
+      "Tailwind CSS",
+      "PostgreSQL"
+    ]
+  },
+  "location": {
+    "city": "Padang",
+    "province": "Sumatera Barat",
+    "country": "Indonesia",
+    "address": "Komplek Cendana, Mata Air, Padang Selatan, Kota Padang",
+    "lat": -0.972837,
+    "lng": 100.383104,
+    "zoom": 13,
+    "note": "Berbasis di Kota Padang (WIB / UTC+7). Terbuka untuk magang WFO area Padang maupun remote/hybrid."
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Sistem Informasi PT. Sinergi Prima Servisindo",
+      "period": "September 2026 – Sekarang",
+      "category": "Web Application",
+      "role": "Backend Developer",
+      "client": "PT. Sinergi Prima Servisindo",
+      "description": "Sistem Informasi Profil & Manajemen Servis Terpadu berbasis web yang dirancang untuk PT. Sinergi Prima Servisindo. Aplikasi ini menyajikan profil perusahaan, katalog layanan tenaga kerja & fasilitas, pengajuan penawaran kerja sama client (terintegrasi dengan EmailJS), serta panel operasional internal untuk Admin Perusahaan, Admin Pegawai, dan Tenaga Kerja.",
+      "photos": [
+        "/uploads/1797515904002-screenshot-2026-12-17-205731.png",
+        "/uploads/1797516129709-screenshot-2026-12-17-210112.png",
+        "/uploads/1797516142696-screenshot-2026-12-17-210144.png"
+      ],
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "JavaScript",
+        "Tailwind CSS",
+        "MySQL",
+        "Figma"
+      ],
+      "links": []
+    },
+    {
+      "id": "proj-2",
+      "title": "Ziaz Pet Shop",
+      "period": "September  2026 - Sekarang",
+      "category": "Web Application",
+      "role": "Frontend & GIS Developer",
+      "client": "Ziaz Petshop",
+      "description": "Ziaz PetShop adalah platform e-commerce berbasis web yang dirancang untuk mempermudah pemesanan kebutuhan hewan peliharaan, layanan perawatan (grooming), hingga penjemputan barang secara online.",
+      "photos": [
+        "/uploads/1797517244028-screenshot-2026-12-17-210621.png",
+        "/uploads/1797517244066-screenshot-2026-12-17-210705.png",
+        "/uploads/1797517244105-screenshot-2026-12-17-211946.png",
+        "/uploads/1797517244172-screenshot-2026-12-17-212014.png"
+      ],
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "JavaScript",
+        "Tailwind CSS",
+        "MySQL",
+        "Figma"
+      ],
+      "links": []
+    },
+    {
+      "id": "proj-3",
+      "title": "Exhibit.id : Portal Pemesanan Tiket Pameran",
+      "period": "Februari 2026 – Juni 2026",
+      "category": "Web Application",
+      "role": "Full-Stack Developer",
+      "client": "Personal Project",
+      "description": "Exhibit.id adalah aplikasi web manajemen pameran dan pemesanan e-tiket berbasis Laravel 13 dan MySQL dengan arsitektur multi-role (Admin, Staff, dan Visitor). Sistem ini memfasilitasi katalog eksplorasi pameran, reservasi tiket dengan validasi kuota harian otomatis, generasi QR Code tiket, verifikasi pembayaran manual (Transfer Bank & QRIS), check-in pengunjung oleh staf, serta dashboard analitik Chart.js dan ekspor laporan ke PDF & Excel.",
+      "photos": [
+        "/uploads/1797529341208-screenshot-2026-12-18-004115.png",
+        "/uploads/1797529341233-screenshot-2026-12-18-004138.png"
+      ],
+      "techStack": [
+        "Laravel",
+        "PHP",
+        "JavaScript",
+        "Tailwind CSS",
+        "MySQL"
+      ],
+      "links": []
+    }
+  ]
+}
